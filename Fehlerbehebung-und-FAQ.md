@@ -4,7 +4,7 @@
 Browser-Cache leeren bzw. **Strg + F5**. Auf Tablets die App/Seite einmal komplett schließen. Die Panel-Version steht unter *EMS-EHS → System & Panel*.
 
 ### Panel zeigt „Demo“ oder „WebSocket: Token ungültig“
-Der langlebige Zugriffstoken fehlt oder ist ungültig → [Wand-Tablet und Kiosk](Wand%E2%80%90Tablet-und-Kiosk).
+Der langlebige Zugriffstoken fehlt oder ist ungültig → [Wand-Tablet und Kiosk](/Sascha883/EMS-ESP-Manager/wiki/Wand%E2%80%90Tablet-und-Kiosk).
 
 ### Werte fehlen im Panel („n. v.“)
 1. Prüfen, ob EMS-ESP mit aktivierter **HA-Discovery** an MQTT angebunden ist.
@@ -15,7 +15,7 @@ Der langlebige Zugriffstoken fehlt oder ist ungültig → [Wand-Tablet und Kiosk
 IP-Adresse prüfen; der Benutzer muss im EMS-ESP **Admin** sein. Zugangsdaten ändern über *Geräte & Dienste → EMS-ESP Manager → ⋮ → Neu konfigurieren*.
 
 ### Bus-Status „Sendefehler“, Regler nicht erkannt
-Tx-Modus fest auf **EMS+** stellen, siehe [Hinweise aus der Praxis](Hinweise-aus-der-Praxis).
+Tx-Modus fest auf **EMS+** stellen, siehe [Hinweise aus der Praxis](/Sascha883/EMS-ESP-Manager/wiki/Hinweise-aus-der-Praxis).
 
 ### Datenbank wächst stark
 Seit v1.22.4 schreibt der Sensor „Bus-Log“ nur bei Zustandsänderung, und alle Log-Aufzeichnungen sind nach einem HA-Neustart aus. Laufende Aufzeichnungen zeigt *EMS-EHS → System & Panel* an – dort ausschalten.
