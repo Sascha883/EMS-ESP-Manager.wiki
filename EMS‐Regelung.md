@@ -26,10 +26,10 @@ Dann wird die Warmwasser-Betriebsart auf **Komfort** gestellt und die Komfort-St
 Die Prüfung läuft alle 5 Minuten in HA. Einstellbar: Zeitfenster, Zieltemperatur, Schwellwerte, Entitäten.
 
 > [!TIP]
-> Bei der Bosch CS5800i gilt: Stopp ≥ Start + 6 K (Komfort). Siehe [Hinweise aus der Praxis](Hinweise-aus-der-Praxis).
+> Bei der Bosch CS5800i gilt: Stopp ≥ Start + 6 K (Komfort). Siehe [Hinweise aus der Praxis](/Sascha883/EMS-ESP-Manager/wiki/Hinweise-aus-der-Praxis).
 
 Die Warmwasseroptimierung gibt es nur für EMS-ESP (nicht für Samsung).
 
 ---
 
-Weiter: [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29)
+Weiter: [Erweiterte Ansicht (Testmodus)](/Sascha883/EMS-ESP-Manager/wiki/Erweiterte-Ansicht-%28Testmodus%29)
