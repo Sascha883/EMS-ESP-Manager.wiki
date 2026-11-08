@@ -21,4 +21,4 @@ EMS-ESP meldet es beim UI 800 teils falsch. Das Panel ermittelt es deshalb aus d
 Hat das Gateway keinen Internetzugang, läuft die EMS-ESP-Uhr weg. Unter *EMS-EHS → Bosch → System → Uhrzeit* lässt sie sich von Home Assistant übernehmen.
 
 ### Externe Eingänge
-Je Eingang nimmt die Wärmepumpe nur die Funktionen an, die auch das UI 800 für diesen Eingang anbietet. Details und Testergebnisse: [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29).
+Je Eingang nimmt die Wärmepumpe nur die Funktionen an, die auch das UI 800 für diesen Eingang anbietet. Details und Testergebnisse: [Erweiterte Ansicht (Testmodus)](/Sascha883/EMS-ESP-Manager/wiki/Erweiterte-Ansicht-%28Testmodus%29).
