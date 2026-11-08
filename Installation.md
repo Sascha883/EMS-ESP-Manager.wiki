@@ -8,7 +8,7 @@
 | **EMS-ESP** (Bosch/Buderus) | 3.7 oder neuer (getestet mit 3.8.x), Zugang mit **Admin**-Benutzer |
 | **Samsung EHS** | statt EMS-ESP: HACS-Integration **EHS Sentinel** mit RS485-Adapter (Steuermodus für Einstellungen) |
 | **MQTT** | MQTT-Integration in Home Assistant, EMS-ESP mit aktivierter HA-Discovery |
-| **Verlauf** | Recorder aktiv (Standard) – für Tageswerte, Warmwasser-Verlauf und [WP-Auswertung](WP%E2%80%90Auswertung) |
+| **Verlauf** | Recorder aktiv (Standard) – für Tageswerte, Warmwasser-Verlauf und [WP-Auswertung](/Sascha883/EMS-ESP-Manager/wiki/WP%E2%80%90Auswertung) |
 | **Brötje / BSB** (optional) | ESP-Bus-Adapter mit BSB-Atom-Firmware ab 1.2 (Zeitprogramme ab 2.6.0) oder BSB-LAN |
 | **Heizstab** (optional) | novolto P2300/P3000 im Netz, Mosquitto-Broker in HA |
 
@@ -45,4 +45,4 @@ Zuordnung, Heizkreis-Namen, Kiosk-Schlüssel, Programmzeiten und die Einstellung
 
 Danach den Eintrag in HACS entfernen und neu starten.
 
-Weiter: [Einrichtung](Einrichtung)
+Weiter: [Einrichtung](/Sascha883/EMS-ESP-Manager/wiki/Einrichtung)
