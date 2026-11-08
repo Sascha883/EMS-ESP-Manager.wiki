@@ -8,7 +8,7 @@
 - [Externe Eingänge 1–4](#externe-eingänge-14)
 - [Funktion anlernen](#funktion-anlernen)
 - [Dimm-Testprogramm](#dimm-testprogramm)
-- Heizstab → siehe [Heizstab (novolto)](Heizstab-%28novolto%29)
+- Heizstab → siehe [Heizstab (novolto)](/Sascha883/EMS-ESP-Manager/wiki/Heizstab-%28novolto%29)
 
 Gilt für Bosch/Buderus-Wärmepumpen am EMS-Bus (entwickelt an einer CS5800i mit UI 800).
 
