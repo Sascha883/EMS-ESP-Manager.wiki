@@ -8,9 +8,9 @@ Panel **2027.01.16** · ESP-Bus-Adapter-Firmware **2.4.0** (Zeitprogramme/Regler
 Fasst alle Änderungen seit dem Pre-Release v1.17.1 zusammen (Zwischenstände v1.17.2 – v1.22.10).
 
 **Neu**
-- **Bosch-Einstellungen** als Reiter „Bosch“ auf der Seite EMS-EHS (ersetzt das Dashboard „EMS-ESP“) – Menü Übersicht · Werte · System · Logs → [Seite EMS-EHS](Seite-EMS%E2%80%90EHS)
-- **WP-Auswertung mit PDF-Bericht** für Bosch, Samsung und Brötje, Vorauswahl 24 h → [WP-Auswertung](WP%E2%80%90Auswertung)
-- **Erweiterte Ansicht (Testmodus)** für Leistungsbegrenzung und Heizstab → [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29)
+- **Bosch-Einstellungen** als Reiter „Bosch“ auf der Seite EMS-EHS (ersetzt das Dashboard „EMS-ESP“) – Menü Übersicht · Werte · System · Logs → [Seite EMS-EHS](/Sascha883/EMS-ESP-Manager/wiki/Seite-EMS%E2%80%90EHS)
+- **WP-Auswertung mit PDF-Bericht** für Bosch, Samsung und Brötje, Vorauswahl 24 h → [WP-Auswertung](/Sascha883/EMS-ESP-Manager/wiki/WP%E2%80%90Auswertung)
+- **Erweiterte Ansicht (Testmodus)** für Leistungsbegrenzung und Heizstab → [Erweiterte Ansicht (Testmodus)](/Sascha883/EMS-ESP-Manager/wiki/Erweiterte-Ansicht-%28Testmodus%29)
 - **Externe Eingänge 1–4** aus dem Panel einstellen und testen, **Dimm-Testprogramm**
 - Brötje: **Zeitprogramme** HK 1–3 + Trinkwasser, **Regler-Uhr**, ESPHome-Adapter koppeln mit API-Schlüssel
 - **Energie – Details** mit Woche · Monat · Jahr
