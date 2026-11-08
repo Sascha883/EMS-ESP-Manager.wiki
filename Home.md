@@ -17,33 +17,33 @@ Der EMS-ESP Manager ist eine Custom-Integration für Home Assistant. Damit bedie
 
 ## Schnellstart
 
-1. [Installation](Installation) über HACS
-2. [Einrichtung](Einrichtung) – Hersteller wählen, Gateway verbinden
-3. Panel **„Bosch EHS“** bzw. **„Samsung EHS“** in der Seitenleiste öffnen → [Bedien-Panel](Bedien%E2%80%90Panel)
-4. Optional: [Wand-Tablet und Kiosk](Wand%E2%80%90Tablet-und-Kiosk)
+1. [Installation](/Sascha883/EMS-ESP-Manager/wiki/Installation) über HACS
+2. [Einrichtung](/Sascha883/EMS-ESP-Manager/wiki/Einrichtung) – Hersteller wählen, Gateway verbinden
+3. Panel **„Bosch EHS“** bzw. **„Samsung EHS“** in der Seitenleiste öffnen → [Bedien-Panel](/Sascha883/EMS-ESP-Manager/wiki/Bedien%E2%80%90Panel)
+4. Optional: [Wand-Tablet und Kiosk](/Sascha883/EMS-ESP-Manager/wiki/Wand%E2%80%90Tablet-und-Kiosk)
 
 ## Inhalt
 
 **Grundlagen**
-- [Installation](Installation) · [Einrichtung](Einrichtung) · [Wand-Tablet und Kiosk](Wand%E2%80%90Tablet-und-Kiosk)
+- [Installation](/Sascha883/EMS-ESP-Manager/wiki/Installation) · [Einrichtung](/Sascha883/EMS-ESP-Manager/wiki/Einrichtung) · [Wand-Tablet und Kiosk](/Sascha883/EMS-ESP-Manager/wiki/Wand%E2%80%90Tablet-und-Kiosk)
 
 **Bedienung**
-- [Bedien-Panel](Bedien%E2%80%90Panel) – Heizen, Warmwasser, Programmzeiten, Energie, Service
-- [Seite EMS-EHS](Seite-EMS%E2%80%90EHS) – Bosch-Einstellungen (Übersicht · Werte · System · Logs), System & Panel
-- [WP-Auswertung](WP%E2%80%90Auswertung) – Bewertung der Wärmepumpe mit PDF-Bericht
+- [Bedien-Panel](/Sascha883/EMS-ESP-Manager/wiki/Bedien%E2%80%90Panel) – Heizen, Warmwasser, Programmzeiten, Energie, Service
+- [Seite EMS-EHS](/Sascha883/EMS-ESP-Manager/wiki/Seite-EMS%E2%80%90EHS) – Bosch-Einstellungen (Übersicht · Werte · System · Logs), System & Panel
+- [WP-Auswertung](/Sascha883/EMS-ESP-Manager/wiki/WP%E2%80%90Auswertung) – Bewertung der Wärmepumpe mit PDF-Bericht
 
 **Funktionen**
-- [EMS-Regelung](EMS%E2%80%90Regelung) – Warmwasseroptimierung mit PV-Strom
-- [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29) – Leistungsbegrenzung, externe Eingänge, Dimm-Testprogramm
-- [Heizstab (novolto)](Heizstab-%28novolto%29)
-- [Samsung EHS](Samsung-EHS)
-- [ESP-Bus-Adapter (BSB)](ESP%E2%80%90Bus%E2%80%90Adapter-%28BSB%29)
+- [EMS-Regelung](/Sascha883/EMS-ESP-Manager/wiki/EMS%E2%80%90Regelung) – Warmwasseroptimierung mit PV-Strom
+- [Erweiterte Ansicht (Testmodus)](/Sascha883/EMS-ESP-Manager/wiki/Erweiterte-Ansicht-%28Testmodus%29) – Leistungsbegrenzung, externe Eingänge, Dimm-Testprogramm
+- [Heizstab (novolto)](/Sascha883/EMS-ESP-Manager/wiki/Heizstab-%28novolto%29)
+- [Samsung EHS](/Sascha883/EMS-ESP-Manager/wiki/Samsung-EHS)
+- [ESP-Bus-Adapter (BSB)](/Sascha883/EMS-ESP-Manager/wiki/ESP%E2%80%90Bus%E2%80%90Adapter-%28BSB%29)
 
 **Referenz**
-- [Entitäten und Zuordnung](Entit%C3%A4ten-und-Zuordnung)
-- [Hinweise aus der Praxis](Hinweise-aus-der-Praxis) (Bosch CS5800i / UI 800)
-- [Fehlerbehebung und FAQ](Fehlerbehebung-und-FAQ)
-- [Versionen](Versionen) · [Lizenz](Lizenz)
+- [Entitäten und Zuordnung](/Sascha883/EMS-ESP-Manager/wiki/Entit%C3%A4ten-und-Zuordnung)
+- [Hinweise aus der Praxis](/Sascha883/EMS-ESP-Manager/wiki/Hinweise-aus-der-Praxis) (Bosch CS5800i / UI 800)
+- [Fehlerbehebung und FAQ](/Sascha883/EMS-ESP-Manager/wiki/Fehlerbehebung-und-FAQ)
+- [Versionen](/Sascha883/EMS-ESP-Manager/wiki/Versionen) · [Lizenz](/Sascha883/EMS-ESP-Manager/wiki/Lizenz)
 
 > [!NOTE]
 > Kein offizielles Projekt von EMS-ESP, BBQKees, Bosch, Buderus, Samsung, Brötje oder anderen Herstellern; es besteht keine Verbindung zu diesen Unternehmen. Hersteller- und Produktnamen sind Marken ihrer Inhaber und werden nur verwendet, um anzugeben, mit welchen Geräten die Integration zusammenarbeitet. Nutzung auf eigene Gefahr – Änderungen an Wärmepumpen-Parametern nur mit Fachkenntnis.
