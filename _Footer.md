@@ -1,0 +1,1 @@
+EMS-ESP Manager v1.23.0 · [PolyForm Noncommercial 1.0.0](https://github.com/Sascha883/EMS-ESP-Manager/blob/HEAD/LICENSE) · **Sascha Matheis Haustechnik** · Espenau · [haustechnik-matheis.de](https://haustechnik-matheis.de) · Instagram [@haustechnik_matheis](https://www.instagram.com/haustechnik_matheis)
