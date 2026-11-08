@@ -36,7 +36,7 @@ Dazu Betrieb: Flüstermodus, Zone 2, Leistungsbegrenzung.
 Menü **Übersicht · Werte · System · Bus · Logs**:
 - **Übersicht** – EHS Sentinel, Wärmepumpe, Fachbetrieb, Versionen, Kiosk
 - **Werte** – Umschalter Einstellungen / Messwerte (Betrieb, FSV 10xx–50xx direkt bedienbar, Messwerte mit Suche)
-- **System** – Verbindung, Zuordnung, Versionen, [WP-Auswertung](WP%E2%80%90Auswertung)
+- **System** – Verbindung, Zuordnung, Versionen, [WP-Auswertung](/Sascha883/EMS-ESP-Manager/wiki/WP%E2%80%90Auswertung)
 - **Bus** – Paketzähler
 - **Logs** – EHS-Log
 
@@ -44,4 +44,4 @@ Menü **Übersicht · Werte · System · Bus · Logs**:
 - Warmwasseroptimierung (nur EMS-ESP)
 - Bosch-Menüpunkte ohne Samsung-Gegenstück werden automatisch ausgeblendet.
 
-Die Heizstab-Regelung ([Heizstab (novolto)](Heizstab-%28novolto%29)) ist auch bei Samsung verfügbar.
+Die Heizstab-Regelung ([Heizstab (novolto)](/Sascha883/EMS-ESP-Manager/wiki/Heizstab-%28novolto%29)) ist auch bei Samsung verfügbar.
