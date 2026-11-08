@@ -21,7 +21,7 @@ Eigenes Dashboard unter `/ems-bsb` im Stil des Bosch-Bedienfelds, Name je nach g
 - Kacheln: Wärmeerzeuger, Heizkreis 1/2, Trinkwasser, Solar, ESP-Bus-Adapter
 - Menü **Übersicht · Werte · System · Bus · Logs**
 - Tabellenansicht (Einstellungen, Messwerte, Info & Log) über „Wärmeerzeuger“
-- [Kessel-Auswertung](WP%E2%80%90Auswertung) unter System
+- [Kessel-Auswertung](/Sascha883/EMS-ESP-Manager/wiki/WP%E2%80%90Auswertung) unter System
 
 ## Funktionen
 - **Regler-Erkennung:** 6224 Geräte-Identifikation, 6225 Gerätefamilie, 6226 Gerätevariante, Zuordnung der Baureihe.
