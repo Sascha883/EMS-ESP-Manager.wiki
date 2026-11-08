@@ -17,33 +17,33 @@ Der EMS-ESP Manager ist eine Custom-Integration für Home Assistant. Damit bedie
 
 ## Schnellstart
 
-1. [[Installation]] über HACS
-2. [[Einrichtung]] – Hersteller wählen, Gateway verbinden
-3. Panel **„Bosch EHS“** bzw. **„Samsung EHS“** in der Seitenleiste öffnen → [[Bedien-Panel]]
-4. Optional: [[Wand-Tablet und Kiosk|Wand-Tablet-und-Kiosk]]
+1. [Installation](Installation) über HACS
+2. [Einrichtung](Einrichtung) – Hersteller wählen, Gateway verbinden
+3. Panel **„Bosch EHS“** bzw. **„Samsung EHS“** in der Seitenleiste öffnen → [Bedien-Panel](Bedien%E2%80%90Panel)
+4. Optional: [Wand-Tablet und Kiosk](Wand%E2%80%90Tablet-und-Kiosk)
 
 ## Inhalt
 
 **Grundlagen**
-- [[Installation]] · [[Einrichtung]] · [[Wand-Tablet und Kiosk|Wand-Tablet-und-Kiosk]]
+- [Installation](Installation) · [Einrichtung](Einrichtung) · [Wand-Tablet und Kiosk](Wand%E2%80%90Tablet-und-Kiosk)
 
 **Bedienung**
-- [[Bedien-Panel]] – Heizen, Warmwasser, Programmzeiten, Energie, Service
-- [[Seite EMS-EHS|Seite-EMS-EHS]] – Bosch-Einstellungen (Übersicht · Werte · System · Logs), System & Panel
-- [[WP-Auswertung]] – Bewertung der Wärmepumpe mit PDF-Bericht
+- [Bedien-Panel](Bedien%E2%80%90Panel) – Heizen, Warmwasser, Programmzeiten, Energie, Service
+- [Seite EMS-EHS](Seite-EMS%E2%80%90EHS) – Bosch-Einstellungen (Übersicht · Werte · System · Logs), System & Panel
+- [WP-Auswertung](WP%E2%80%90Auswertung) – Bewertung der Wärmepumpe mit PDF-Bericht
 
 **Funktionen**
-- [[EMS-Regelung]] – Warmwasseroptimierung mit PV-Strom
-- [[Erweiterte Ansicht (Testmodus)|Erweiterte-Ansicht-Testmodus]] – Leistungsbegrenzung, externe Eingänge, Dimm-Testprogramm
-- [[Heizstab (novolto)|Heizstab-novolto]]
-- [[Samsung EHS|Samsung-EHS]]
-- [[ESP-Bus-Adapter (BSB)|ESP-Bus-Adapter-BSB]]
+- [EMS-Regelung](EMS%E2%80%90Regelung) – Warmwasseroptimierung mit PV-Strom
+- [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29) – Leistungsbegrenzung, externe Eingänge, Dimm-Testprogramm
+- [Heizstab (novolto)](Heizstab-%28novolto%29)
+- [Samsung EHS](Samsung-EHS)
+- [ESP-Bus-Adapter (BSB)](ESP%E2%80%90Bus%E2%80%90Adapter-%28BSB%29)
 
 **Referenz**
-- [[Entitäten und Zuordnung|Entitaeten-und-Zuordnung]]
-- [[Hinweise aus der Praxis|Hinweise-aus-der-Praxis]] (Bosch CS5800i / UI 800)
-- [[Fehlerbehebung und FAQ|Fehlerbehebung-und-FAQ]]
-- [[Versionen]] · [[Lizenz]]
+- [Entitäten und Zuordnung](Entit%C3%A4ten-und-Zuordnung)
+- [Hinweise aus der Praxis](Hinweise-aus-der-Praxis) (Bosch CS5800i / UI 800)
+- [Fehlerbehebung und FAQ](Fehlerbehebung-und-FAQ)
+- [Versionen](Versionen) · [Lizenz](Lizenz)
 
 > [!NOTE]
 > Kein offizielles Projekt von EMS-ESP, BBQKees, Bosch, Buderus, Samsung, Brötje oder anderen Herstellern; es besteht keine Verbindung zu diesen Unternehmen. Hersteller- und Produktnamen sind Marken ihrer Inhaber und werden nur verwendet, um anzugeben, mit welchen Geräten die Integration zusammenarbeitet. Nutzung auf eigene Gefahr – Änderungen an Wärmepumpen-Parametern nur mit Fachkenntnis.
