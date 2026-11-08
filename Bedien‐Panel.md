@@ -1,6 +1,6 @@
 # Bedien-Panel (Bosch EHS / Samsung EHS)
 
-Eigene Touch-Oberfläche im Stil eines Wärmepumpen-Bedienteils – als Eintrag in der Seitenleiste oder als [Kiosk-Adresse](Wand%E2%80%90Tablet-und-Kiosk) für ein Wand-Tablet. Bosch und Samsung nutzen dasselbe Panel mit derselben Menüführung; Samsung in eigenen Farben (hell, Samsung-Blau). Menüpunkte ohne Gegenstück beim jeweiligen Hersteller werden automatisch ausgeblendet.
+Eigene Touch-Oberfläche im Stil eines Wärmepumpen-Bedienteils – als Eintrag in der Seitenleiste oder als [Kiosk-Adresse](/Sascha883/EMS-ESP-Manager/wiki/Wand%E2%80%90Tablet-und-Kiosk) für ein Wand-Tablet. Bosch und Samsung nutzen dasselbe Panel mit derselben Menüführung; Samsung in eigenen Farben (hell, Samsung-Blau). Menüpunkte ohne Gegenstück beim jeweiligen Hersteller werden automatisch ausgeblendet.
 
 | Startseite | Heizen |
 |:---:|:---:|
@@ -37,12 +37,12 @@ Eigene Touch-Oberfläche im Stil eines Wärmepumpen-Bedienteils – als Eintrag 
 - **Diagnose** und **Übersicht Kältekreislauf** (Temperaturen, Drücke, Kompressor, Ventilator, Expansionsventile – umschaltbar auf Bosch-Bezeichnungen).
 - **Geräte am EMS-Bus** mit Softwarestand, Bus-ID und Produkt-ID (*Service → Info*).
 - **Störung und Wartungsmeldung zurücksetzen** direkt im Panel.
-- **Externer Eingang** – siehe [Erweiterte Ansicht (Testmodus)](Erweiterte-Ansicht-%28Testmodus%29).
+- **Externer Eingang** – siehe [Erweiterte Ansicht (Testmodus)](/Sascha883/EMS-ESP-Manager/wiki/Erweiterte-Ansicht-%28Testmodus%29).
 
 <img src="https://github.com/Sascha883/EMS-ESP-Manager/raw/HEAD/docs/images/panel-kaeltekreis.png" width="380">
 
 ## EMS-Regelung
-Menüpunkt im Panel für die Regelfunktionen, die in Home Assistant laufen – siehe [EMS-Regelung](EMS%E2%80%90Regelung).
+Menüpunkt im Panel für die Regelfunktionen, die in Home Assistant laufen – siehe [EMS-Regelung](/Sascha883/EMS-ESP-Manager/wiki/EMS%E2%80%90Regelung).
 
 ## Einstellungen / System
 - **Internet**: Verbindungsstatus (`Verbunden (ws)` / `Demo`).
